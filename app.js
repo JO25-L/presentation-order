@@ -1,13 +1,13 @@
 const topics=[
-'To what extent does Car-free street increase pedestrian lingering time and crowd clustering relative to non-treated streets?',
-'Do Cash Lottery Incentives Work? Evidence from COVID-19 Vaccination and Implications for Future Pandemics',
-'Did COVID Stimulus Payments Boost Spending More in Low-Income Areas?',
-'Micromobility (Citybike) effect on For Hire Vehicles (Uber/Lyft) in NYC?',
-'Does Participating in Financial Education Improve Individuals’ Credit Outcomes?',
-'Does the ChatGPT intervention help professionals complete writing tasks faster and produce higher-quality work?',
-'Does improving street lighting reduce nighttime crime?',
-'One group sees an expensive product first, while another sees a cheaper product first. Measure which product they eventually choose and how much they spend.',
-'Does Daylight Saving Time (DST) Affect Evening Cycling Activity in New York City?'
+  "To what extent does Car-free street increase pedestrian lingering time and crowd clustering relative to non-treated streets?",
+  "Do Cash Lottery Incentives Work? Evidence from COVID-19 Vaccination and Implications for Future Pandemics",
+  "Did COVID Stimulus Payments Boost Spending More in Low-Income Areas?",
+  "Does Citi Bike availability reduce short rideshare trips in NYC?",
+  "Does Participating in Financial Education Improve Individuals’ Credit Outcomes?",
+  "Does Human-editing on AI-generated writing produce higher-quality work?",
+  "Does improving street lighting reduce nighttime crime?",
+  "One group sees an expensive product first, while another sees a cheaper product first. Measure which product they eventually choose and how much they spend.",
+  "Evaluating the Impact of Evening Daylight on Citi Bike Ridership in New York City"
 ];
 const $=id=>document.getElementById(id),key='presentation-order-topics-v5';let order=[],busy=false,group9Slot=randomIndex(3)+2;
 try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&[2,3,4].includes(saved.group9Slot)&&Array.isArray(saved.order)&&saved.order.length<=9&&saved.order.every(i=>Number.isInteger(i)&&i>=0&&i<9)&&new Set(saved.order).size===saved.order.length&&saved.order.every((g,i)=>i===saved.group9Slot?g===8:g!==8)){order=saved.order;group9Slot=saved.group9Slot;}}catch{}
